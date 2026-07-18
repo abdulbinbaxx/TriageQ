@@ -1,0 +1,6 @@
+{
+  "name": "TriageQ",
+  "description": "A Campus Clinic Triage and Queue system for university students featuring elegant Neumorphic styling and AI symptom analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
